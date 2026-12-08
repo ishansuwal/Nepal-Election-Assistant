@@ -27,11 +27,6 @@ The application retrieves relevant information from a collection of Nepal-specif
 
 ### Example 2: Question and Answer
 
-**Question 2**
-
-
-**Generated Answer**
-
 ![Answer 2](screenshots/Ans2.png)
 
 ### PDF Reference Viewer
