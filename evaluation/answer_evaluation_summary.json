@@ -1,0 +1,23 @@
+{
+    "total_questions": 20,
+    "metrics": {
+        "correctness": {
+            "average_score": 4.8,
+            "percentage": 96.0
+        },
+        "faithfulness": {
+            "average_score": 4.95,
+            "percentage": 99.0
+        },
+        "answer_relevancy": {
+            "average_score": 4.8,
+            "percentage": 96.0
+        },
+        "citation_accuracy": {
+            "average_score": 5.0,
+            "percentage": 100.0
+        }
+    },
+    "overall_average": 4.89,
+    "overall_percentage": 97.8
+}

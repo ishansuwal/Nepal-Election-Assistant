@@ -1,0 +1,1059 @@
+{
+    "batch": "batch_1",
+    "total_questions": 10,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "overall_metrics": {
+        "k_5": {
+            "precision": 0.14,
+            "recall": 0.7,
+            "mrr": 0.5167,
+            "hit_rate": 0.7
+        },
+        "k_10": {
+            "precision": 0.09,
+            "recall": 0.9,
+            "mrr": 0.5458,
+            "hit_rate": 0.9
+        },
+        "k_20": {
+            "precision": 0.05,
+            "recall": 0.95,
+            "mrr": 0.5517,
+            "hit_rate": 1.0
+        }
+    },
+    "question_results": [
+        {
+            "id": "Q01",
+            "question": "What is an election, and what role does it play in democratic governance?",
+            "relevant_chunks": [
+                "chunk_00303"
+            ],
+            "retrieved_chunks": [
+                "chunk_00303",
+                "chunk_00337",
+                "chunk_00307",
+                "chunk_00296",
+                "chunk_00372",
+                "chunk_00335",
+                "chunk_00017",
+                "chunk_00329",
+                "chunk_00008",
+                "chunk_00291",
+                "chunk_00437",
+                "chunk_00009",
+                "chunk_00015",
+                "chunk_00436",
+                "chunk_00311",
+                "chunk_00419",
+                "chunk_00354",
+                "chunk_00336",
+                "chunk_00369",
+                "chunk_00020",
+                "chunk_00308",
+                "chunk_00295",
+                "chunk_00018",
+                "chunk_00418",
+                "chunk_00312",
+                "chunk_00370",
+                "chunk_00014",
+                "chunk_00371",
+                "chunk_00338",
+                "chunk_00304",
+                "chunk_00420",
+                "chunk_00016",
+                "chunk_00021"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00303"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00303",
+                        "chunk_00337",
+                        "chunk_00307",
+                        "chunk_00296",
+                        "chunk_00372"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00303"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00303",
+                        "chunk_00337",
+                        "chunk_00307",
+                        "chunk_00296",
+                        "chunk_00372",
+                        "chunk_00335",
+                        "chunk_00017",
+                        "chunk_00329",
+                        "chunk_00008",
+                        "chunk_00291"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00303"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00303",
+                        "chunk_00337",
+                        "chunk_00307",
+                        "chunk_00296",
+                        "chunk_00372",
+                        "chunk_00335",
+                        "chunk_00017",
+                        "chunk_00329",
+                        "chunk_00008",
+                        "chunk_00291",
+                        "chunk_00437",
+                        "chunk_00009",
+                        "chunk_00015",
+                        "chunk_00436",
+                        "chunk_00311",
+                        "chunk_00419",
+                        "chunk_00354",
+                        "chunk_00336",
+                        "chunk_00369",
+                        "chunk_00020"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q02",
+            "question": "What is an electoral system?",
+            "relevant_chunks": [
+                "chunk_00312"
+            ],
+            "retrieved_chunks": [
+                "chunk_00312",
+                "chunk_00303",
+                "chunk_00311",
+                "chunk_00008",
+                "chunk_00009",
+                "chunk_00337",
+                "chunk_00289",
+                "chunk_00304",
+                "chunk_00316",
+                "chunk_00315",
+                "chunk_00016",
+                "chunk_00001",
+                "chunk_00015",
+                "chunk_00354",
+                "chunk_00022",
+                "chunk_00296",
+                "chunk_00328",
+                "chunk_00340",
+                "chunk_00329",
+                "chunk_00437"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00303",
+                        "chunk_00311",
+                        "chunk_00008",
+                        "chunk_00009"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00303",
+                        "chunk_00311",
+                        "chunk_00008",
+                        "chunk_00009",
+                        "chunk_00337",
+                        "chunk_00289",
+                        "chunk_00304",
+                        "chunk_00316",
+                        "chunk_00315"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00303",
+                        "chunk_00311",
+                        "chunk_00008",
+                        "chunk_00009",
+                        "chunk_00337",
+                        "chunk_00289",
+                        "chunk_00304",
+                        "chunk_00316",
+                        "chunk_00315",
+                        "chunk_00016",
+                        "chunk_00001",
+                        "chunk_00015",
+                        "chunk_00354",
+                        "chunk_00022",
+                        "chunk_00296",
+                        "chunk_00328",
+                        "chunk_00340",
+                        "chunk_00329",
+                        "chunk_00437"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q03",
+            "question": "How does the First Past the Post (FPTP) system determine the winner?",
+            "relevant_chunks": [
+                "chunk_00312"
+            ],
+            "retrieved_chunks": [
+                "chunk_00076",
+                "chunk_00437",
+                "chunk_00440",
+                "chunk_00316",
+                "chunk_00379",
+                "chunk_00067",
+                "chunk_00407",
+                "chunk_00312",
+                "chunk_00295",
+                "chunk_00072",
+                "chunk_00040",
+                "chunk_00326",
+                "chunk_00354",
+                "chunk_00447",
+                "chunk_00328",
+                "chunk_00313",
+                "chunk_00408",
+                "chunk_00015",
+                "chunk_00323",
+                "chunk_00068"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "mrr": 0,
+                    "hit_rate": 0,
+                    "relevant_retrieved": [],
+                    "retrieved_chunks": [
+                        "chunk_00076",
+                        "chunk_00437",
+                        "chunk_00440",
+                        "chunk_00316",
+                        "chunk_00379"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 0.125,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00076",
+                        "chunk_00437",
+                        "chunk_00440",
+                        "chunk_00316",
+                        "chunk_00379",
+                        "chunk_00067",
+                        "chunk_00407",
+                        "chunk_00312",
+                        "chunk_00295",
+                        "chunk_00072"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 0.125,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00076",
+                        "chunk_00437",
+                        "chunk_00440",
+                        "chunk_00316",
+                        "chunk_00379",
+                        "chunk_00067",
+                        "chunk_00407",
+                        "chunk_00312",
+                        "chunk_00295",
+                        "chunk_00072",
+                        "chunk_00040",
+                        "chunk_00326",
+                        "chunk_00354",
+                        "chunk_00447",
+                        "chunk_00328",
+                        "chunk_00313",
+                        "chunk_00408",
+                        "chunk_00015",
+                        "chunk_00323",
+                        "chunk_00068"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q04",
+            "question": "Why does Nepal use both direct and proportional electoral systems?",
+            "relevant_chunks": [
+                "chunk_00312"
+            ],
+            "retrieved_chunks": [
+                "chunk_00312",
+                "chunk_00311",
+                "chunk_00061",
+                "chunk_00071",
+                "chunk_00379",
+                "chunk_00001",
+                "chunk_00008",
+                "chunk_00022",
+                "chunk_00067",
+                "chunk_00009",
+                "chunk_00012",
+                "chunk_00297",
+                "chunk_00303",
+                "chunk_00125",
+                "chunk_00070",
+                "chunk_00017",
+                "chunk_00011",
+                "chunk_00015",
+                "chunk_00369",
+                "chunk_00000",
+                "chunk_00298",
+                "chunk_00014",
+                "chunk_00010",
+                "chunk_00304",
+                "chunk_00016",
+                "chunk_00069",
+                "chunk_00126",
+                "chunk_00068",
+                "chunk_00313",
+                "chunk_00021"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00311",
+                        "chunk_00061",
+                        "chunk_00071",
+                        "chunk_00379"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00311",
+                        "chunk_00061",
+                        "chunk_00071",
+                        "chunk_00379",
+                        "chunk_00001",
+                        "chunk_00008",
+                        "chunk_00022",
+                        "chunk_00067",
+                        "chunk_00009"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00312"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00312",
+                        "chunk_00311",
+                        "chunk_00061",
+                        "chunk_00071",
+                        "chunk_00379",
+                        "chunk_00001",
+                        "chunk_00008",
+                        "chunk_00022",
+                        "chunk_00067",
+                        "chunk_00009",
+                        "chunk_00012",
+                        "chunk_00297",
+                        "chunk_00303",
+                        "chunk_00125",
+                        "chunk_00070",
+                        "chunk_00017",
+                        "chunk_00011",
+                        "chunk_00015",
+                        "chunk_00369",
+                        "chunk_00000"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q05",
+            "question": "Which constitutional body is responsible for conducting elections in Nepal?",
+            "relevant_chunks": [
+                "chunk_00335"
+            ],
+            "retrieved_chunks": [
+                "chunk_00335",
+                "chunk_00303",
+                "chunk_00069",
+                "chunk_00311",
+                "chunk_00293",
+                "chunk_00336",
+                "chunk_00421",
+                "chunk_00011",
+                "chunk_00017",
+                "chunk_00015",
+                "chunk_00009",
+                "chunk_00022",
+                "chunk_00070",
+                "chunk_00121",
+                "chunk_00045",
+                "chunk_00219",
+                "chunk_00314",
+                "chunk_00308",
+                "chunk_00309",
+                "chunk_00020",
+                "chunk_00312",
+                "chunk_00012",
+                "chunk_00010",
+                "chunk_00294",
+                "chunk_00021",
+                "chunk_00071",
+                "chunk_00019",
+                "chunk_00014",
+                "chunk_00120",
+                "chunk_00315",
+                "chunk_00302",
+                "chunk_00008",
+                "chunk_00016",
+                "chunk_00023",
+                "chunk_00044",
+                "chunk_00220",
+                "chunk_00292",
+                "chunk_00046",
+                "chunk_00304"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00335"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00303",
+                        "chunk_00069",
+                        "chunk_00311",
+                        "chunk_00293"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00335"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00303",
+                        "chunk_00069",
+                        "chunk_00311",
+                        "chunk_00293",
+                        "chunk_00336",
+                        "chunk_00421",
+                        "chunk_00011",
+                        "chunk_00017",
+                        "chunk_00015"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 1.0,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00335"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00303",
+                        "chunk_00069",
+                        "chunk_00311",
+                        "chunk_00293",
+                        "chunk_00336",
+                        "chunk_00421",
+                        "chunk_00011",
+                        "chunk_00017",
+                        "chunk_00015",
+                        "chunk_00009",
+                        "chunk_00022",
+                        "chunk_00070",
+                        "chunk_00121",
+                        "chunk_00045",
+                        "chunk_00219",
+                        "chunk_00314",
+                        "chunk_00308",
+                        "chunk_00309",
+                        "chunk_00020"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q06",
+            "question": "What are the Election Commission's main election-management responsibilities?",
+            "relevant_chunks": [
+                "chunk_00336"
+            ],
+            "retrieved_chunks": [
+                "chunk_00335",
+                "chunk_00336",
+                "chunk_00437",
+                "chunk_00219",
+                "chunk_00425",
+                "chunk_00372",
+                "chunk_00303",
+                "chunk_00069",
+                "chunk_00374",
+                "chunk_00421",
+                "chunk_00337",
+                "chunk_00422",
+                "chunk_00029",
+                "chunk_00419",
+                "chunk_00382",
+                "chunk_00050",
+                "chunk_00020",
+                "chunk_00365",
+                "chunk_00433",
+                "chunk_00015",
+                "chunk_00418",
+                "chunk_00218"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 0.5,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00437",
+                        "chunk_00219",
+                        "chunk_00425"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 0.5,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00437",
+                        "chunk_00219",
+                        "chunk_00425",
+                        "chunk_00372",
+                        "chunk_00303",
+                        "chunk_00069",
+                        "chunk_00374",
+                        "chunk_00421"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 0.5,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00437",
+                        "chunk_00219",
+                        "chunk_00425",
+                        "chunk_00372",
+                        "chunk_00303",
+                        "chunk_00069",
+                        "chunk_00374",
+                        "chunk_00421",
+                        "chunk_00337",
+                        "chunk_00422",
+                        "chunk_00029",
+                        "chunk_00419",
+                        "chunk_00382",
+                        "chunk_00050",
+                        "chunk_00020",
+                        "chunk_00365",
+                        "chunk_00433",
+                        "chunk_00015"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q07",
+            "question": "What regulatory and monitoring responsibilities does the Election Commission have?",
+            "relevant_chunks": [
+                "chunk_00336"
+            ],
+            "retrieved_chunks": [
+                "chunk_00425",
+                "chunk_00335",
+                "chunk_00336",
+                "chunk_00433",
+                "chunk_00435",
+                "chunk_00437",
+                "chunk_00050",
+                "chunk_00422",
+                "chunk_00219",
+                "chunk_00069",
+                "chunk_00374",
+                "chunk_00421",
+                "chunk_00365",
+                "chunk_00434",
+                "chunk_00418",
+                "chunk_00436",
+                "chunk_00419",
+                "chunk_00077",
+                "chunk_00406",
+                "chunk_00075",
+                "chunk_00417"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00425",
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00433",
+                        "chunk_00435"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00425",
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00433",
+                        "chunk_00435",
+                        "chunk_00437",
+                        "chunk_00050",
+                        "chunk_00422",
+                        "chunk_00219",
+                        "chunk_00069"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00336"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00425",
+                        "chunk_00335",
+                        "chunk_00336",
+                        "chunk_00433",
+                        "chunk_00435",
+                        "chunk_00437",
+                        "chunk_00050",
+                        "chunk_00422",
+                        "chunk_00219",
+                        "chunk_00069",
+                        "chunk_00374",
+                        "chunk_00421",
+                        "chunk_00365",
+                        "chunk_00434",
+                        "chunk_00418",
+                        "chunk_00436",
+                        "chunk_00419",
+                        "chunk_00077",
+                        "chunk_00406",
+                        "chunk_00075"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q08",
+            "question": "What responsibilities does Article 246(1) assign to the Election Commission?",
+            "relevant_chunks": [
+                "chunk_00218"
+            ],
+            "retrieved_chunks": [
+                "chunk_00335",
+                "chunk_00219",
+                "chunk_00425",
+                "chunk_00433",
+                "chunk_00421",
+                "chunk_00218",
+                "chunk_00002",
+                "chunk_00217",
+                "chunk_00336",
+                "chunk_00252",
+                "chunk_00069",
+                "chunk_00435",
+                "chunk_00406",
+                "chunk_00418",
+                "chunk_00229",
+                "chunk_00238",
+                "chunk_00139",
+                "chunk_00422",
+                "chunk_00257",
+                "chunk_00447"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "mrr": 0,
+                    "hit_rate": 0,
+                    "relevant_retrieved": [],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00219",
+                        "chunk_00425",
+                        "chunk_00433",
+                        "chunk_00421"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 0.1667,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00218"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00219",
+                        "chunk_00425",
+                        "chunk_00433",
+                        "chunk_00421",
+                        "chunk_00218",
+                        "chunk_00002",
+                        "chunk_00217",
+                        "chunk_00336",
+                        "chunk_00252"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 0.1667,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00218"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00335",
+                        "chunk_00219",
+                        "chunk_00425",
+                        "chunk_00433",
+                        "chunk_00421",
+                        "chunk_00218",
+                        "chunk_00002",
+                        "chunk_00217",
+                        "chunk_00336",
+                        "chunk_00252",
+                        "chunk_00069",
+                        "chunk_00435",
+                        "chunk_00406",
+                        "chunk_00418",
+                        "chunk_00229",
+                        "chunk_00238",
+                        "chunk_00139",
+                        "chunk_00422",
+                        "chunk_00257",
+                        "chunk_00447"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q09",
+            "question": "What additional powers and responsibilities are provided in Article 246(2)-(5)?",
+            "relevant_chunks": [
+                "chunk_00218",
+                "chunk_00219"
+            ],
+            "retrieved_chunks": [
+                "chunk_00228",
+                "chunk_00279",
+                "chunk_00237",
+                "chunk_00224",
+                "chunk_00168",
+                "chunk_00257",
+                "chunk_00222",
+                "chunk_00247",
+                "chunk_00223",
+                "chunk_00106",
+                "chunk_00288",
+                "chunk_00112",
+                "chunk_00166",
+                "chunk_00236",
+                "chunk_00281",
+                "chunk_00101",
+                "chunk_00219",
+                "chunk_00216",
+                "chunk_00268",
+                "chunk_00250"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "mrr": 0,
+                    "hit_rate": 0,
+                    "relevant_retrieved": [],
+                    "retrieved_chunks": [
+                        "chunk_00228",
+                        "chunk_00279",
+                        "chunk_00237",
+                        "chunk_00224",
+                        "chunk_00168"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "mrr": 0,
+                    "hit_rate": 0,
+                    "relevant_retrieved": [],
+                    "retrieved_chunks": [
+                        "chunk_00228",
+                        "chunk_00279",
+                        "chunk_00237",
+                        "chunk_00224",
+                        "chunk_00168",
+                        "chunk_00257",
+                        "chunk_00222",
+                        "chunk_00247",
+                        "chunk_00223",
+                        "chunk_00106"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 0.5,
+                    "mrr": 0.0588,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00219"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00228",
+                        "chunk_00279",
+                        "chunk_00237",
+                        "chunk_00224",
+                        "chunk_00168",
+                        "chunk_00257",
+                        "chunk_00222",
+                        "chunk_00247",
+                        "chunk_00223",
+                        "chunk_00106",
+                        "chunk_00288",
+                        "chunk_00112",
+                        "chunk_00166",
+                        "chunk_00236",
+                        "chunk_00281",
+                        "chunk_00101",
+                        "chunk_00219",
+                        "chunk_00216",
+                        "chunk_00268",
+                        "chunk_00250"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "Q10",
+            "question": "What is a voter list, why is it important, and how is it maintained?",
+            "relevant_chunks": [
+                "chunk_00353"
+            ],
+            "retrieved_chunks": [
+                "chunk_00352",
+                "chunk_00407",
+                "chunk_00353",
+                "chunk_00374",
+                "chunk_00406",
+                "chunk_00365",
+                "chunk_00372",
+                "chunk_00004",
+                "chunk_00354",
+                "chunk_00437",
+                "chunk_00341",
+                "chunk_00073",
+                "chunk_00028",
+                "chunk_00351",
+                "chunk_00022",
+                "chunk_00382",
+                "chunk_00340",
+                "chunk_00415",
+                "chunk_00304",
+                "chunk_00036"
+            ],
+            "metrics": {
+                "k_5": {
+                    "precision": 0.2,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00353"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00352",
+                        "chunk_00407",
+                        "chunk_00353",
+                        "chunk_00374",
+                        "chunk_00406"
+                    ]
+                },
+                "k_10": {
+                    "precision": 0.1,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00353"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00352",
+                        "chunk_00407",
+                        "chunk_00353",
+                        "chunk_00374",
+                        "chunk_00406",
+                        "chunk_00365",
+                        "chunk_00372",
+                        "chunk_00004",
+                        "chunk_00354",
+                        "chunk_00437"
+                    ]
+                },
+                "k_20": {
+                    "precision": 0.05,
+                    "recall": 1.0,
+                    "mrr": 0.3333,
+                    "hit_rate": 1,
+                    "relevant_retrieved": [
+                        "chunk_00353"
+                    ],
+                    "retrieved_chunks": [
+                        "chunk_00352",
+                        "chunk_00407",
+                        "chunk_00353",
+                        "chunk_00374",
+                        "chunk_00406",
+                        "chunk_00365",
+                        "chunk_00372",
+                        "chunk_00004",
+                        "chunk_00354",
+                        "chunk_00437",
+                        "chunk_00341",
+                        "chunk_00073",
+                        "chunk_00028",
+                        "chunk_00351",
+                        "chunk_00022",
+                        "chunk_00382",
+                        "chunk_00340",
+                        "chunk_00415",
+                        "chunk_00304",
+                        "chunk_00036"
+                    ]
+                }
+            }
+        }
+    ]
+}

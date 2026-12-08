@@ -1,0 +1,10 @@
+
+streamlit==1.68.0
+streamlit-pdf==2.1.0
+PyMuPDF
+tiktoken
+sentence-transformers
+faiss-cpu
+numpy
+groq
+python-dotenv

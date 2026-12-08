@@ -1,0 +1,113 @@
+
+[
+  {
+    "id": "Q11",
+    "type": "factual",
+    "question": "How many members make up the Election Commission of Nepal, and what is its leadership structure?",
+    "ground_truth": {
+      "answer": "The Election Commission consists of a Chief Election Commissioner and four other Commissioners. The Chief Election Commissioner serves as its chairperson.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 133,
+      "relevant_chunks": ["chunk_00217"]
+    }
+  },
+  {
+    "id": "Q12",
+    "type": "procedural",
+    "question": "Who appoints the Chief Election Commissioner and other Election Commissioners in Nepal?",
+    "ground_truth": {
+      "answer": "The President appoints the Chief Election Commissioner and other Election Commissioners on the recommendation of the Constitutional Council.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 133,
+      "relevant_chunks": ["chunk_00217"]
+    }
+  },
+  {
+    "id": "Q13",
+    "type": "factual",
+    "question": "What is the term of office of the Chief Election Commissioner and other Election Commissioners?",
+    "ground_truth": {
+      "answer": "Their term of office is six years from the date of appointment.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 133,
+      "relevant_chunks": ["chunk_00217"]
+    }
+  },
+  {
+    "id": "Q14",
+    "type": "factual",
+    "question": "Under what circumstances can the office of the Chief Election Commissioner or an Election Commissioner become vacant?",
+    "ground_truth": {
+      "answer": "The office becomes vacant if the Commissioner resigns in writing to the President, reaches 65 years of age, is impeached under Article 101, is removed by the President on the recommendation of the Constitutional Council due to physical or mental illness preventing the discharge of duties, or dies.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 133,
+      "relevant_chunks": ["chunk_00217"]
+    }
+  },
+  {
+    "id": "Q15",
+    "type": "procedural",
+    "question": "What assistance must the different levels of government provide to the Election Commission?",
+    "ground_truth": {
+      "answer": "The Government of Nepal, Provincial Government, and Local Government must provide the employees and other assistance required by the Election Commission to perform its constitutional functions.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 135,
+      "relevant_chunks": ["chunk_00219"]
+    }
+  },
+  {
+    "id": "Q16",
+    "type": "conceptual",
+    "question": "What is proportional representation in Nepal's electoral system?",
+    "ground_truth": {
+      "answer": "In proportional representation, voters cast their votes for political parties. Seats are allocated to parties according to their proportion of the total votes received, and representatives are selected from the party's previously submitted closed list.",
+      "source": "English version- YFD Handbook.pdf",
+      "page": 25,
+      "relevant_chunks": ["chunk_00313"]
+    }
+  },
+  {
+    "id": "Q17",
+    "type": "comparative",
+    "question": "How do First Past the Post and Proportional Representation differ in terms of voting and representation?",
+    "ground_truth": {
+      "answer": "Under FPTP, voters vote for individual candidates in constituencies, emphasizing local representation. Under PR, voters vote for political parties, and seats are allocated according to their share of total votes, supporting inclusive representation.",
+      "source": "English version- YFD Handbook.pdf",
+      "page": 25,
+      "relevant_chunks": ["chunk_00312", "chunk_00313"]
+    }
+  },
+  {
+    "id": "Q18",
+    "type": "conceptual",
+    "question": "How does proportional representation help ensure inclusive representation in Nepal?",
+    "ground_truth": {
+      "answer": "The PR system aims to ensure representation of women, Dalits, Indigenous peoples and nationalities, Khas Arya, Madhesi, Tharu, Muslims, residents of backward regions, minorities, persons with disabilities, and other marginalized groups.",
+      "source": "English version- YFD Handbook.pdf",
+      "page": 25,
+      "relevant_chunks": ["chunk_00313"]
+    }
+  },
+  {
+    "id": "Q19",
+    "type": "procedural",
+    "question": "How are seats allocated to political parties under Nepal's proportional representation system?",
+    "ground_truth": {
+      "answer": "Seats are allocated to political parties based on the proportion of total votes they receive. Representatives are then selected from the party's previously submitted closed list according to the number of seats won.",
+      "source": "English version- YFD Handbook.pdf",
+      "page": 25,
+      "relevant_chunks": ["chunk_00313"]
+    }
+  },
+  {
+    "id": "Q20",
+    "type": "factual",
+    "question": "Can a Chief Election Commissioner or Election Commissioner be reappointed after completing their term?",
+    "ground_truth": {
+      "answer": "The Chief Election Commissioner and Commissioners appointed under Article 245(2) are not eligible for reappointment. However, a Commissioner may be appointed as the Chief Election Commissioner, and the term is calculated to include their previous service as a Commissioner.",
+      "source": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+      "page": 133,
+      "relevant_chunks": ["chunk_00217"]
+    }
+  }
+]

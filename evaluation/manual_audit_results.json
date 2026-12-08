@@ -1,0 +1,47 @@
+
+{
+  "audit_type": "manual",
+  "audited_questions": 5,
+  "results": [
+    {
+      "id": "Q02",
+      "correctness": 4,
+      "faithfulness": 3,
+      "answer_relevancy": 4,
+      "citation_accuracy": 4,
+      "finding": "Unsupported generalization: the answer extends the mixed electoral system to provincial and local levels without sufficient evidence in the retrieved context."
+    },
+    {
+      "id": "Q04",
+      "correctness": 5,
+      "faithfulness": 4,
+      "answer_relevancy": 4,
+      "citation_accuracy": 5,
+      "finding": "Mostly supported. Some interpretive expansion beyond the exact wording of the retrieved passages."
+    },
+    {
+      "id": "Q08",
+      "correctness": 5,
+      "faithfulness": 5,
+      "answer_relevancy": 5,
+      "citation_accuracy": 5,
+      "finding": "Correct answer. The relevant Article 246(1) chunk was retrieved, and the cited constitutional page supports the answer."
+    },
+    {
+      "id": "Q11",
+      "correctness": 3,
+      "faithfulness": 5,
+      "answer_relevancy": 4,
+      "citation_accuracy": 5,
+      "finding": "Faithful to the retrieved FAQ, but answers current membership rather than fully explaining the constitutional composition and chairperson structure requested."
+    },
+    {
+      "id": "Q16",
+      "correctness": 5,
+      "faithfulness": 4,
+      "answer_relevancy": 5,
+      "citation_accuracy": 3,
+      "finding": "Core explanation is correct. The 50 percent women representation claim is supported by retrieved context, but the Article 86 reference is inaccurate and inadequately supported."
+    }
+  ]
+}

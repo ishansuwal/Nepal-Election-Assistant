@@ -1,0 +1,545 @@
+[
+    {
+        "id": "Q01",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "What is an election, and what role does it play in democratic governance?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately defines an election and explains its role in democratic governance, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses both parts of the question without irrelevant expansion."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "Citations refer to pages that appear in the retrieved context and correctly support the associated claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is comprehensive, accurate, fully supported by the retrieved material, and well-cited."
+        }
+    },
+    {
+        "id": "Q02",
+        "batch": "batch_1",
+        "category": "conceptual",
+        "question": "What is an electoral system?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately defines an electoral system and includes the key elements from the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer focuses on the definition and relevant details, with no extraneous information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "Citations match the filenames, page numbers, and content in the retrieved context."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is comprehensive, accurate, and well-supported by the provided sources."
+        }
+    },
+    {
+        "id": "Q03",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "How does the First Past the Post (FPTP) system determine the winner?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer correctly states that the candidate with the highest number of votes wins, which directly matches the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are supported by the retrieved context: counting together with PR ballots, highest‑vote winner, and announcement by the returning officer."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question and includes only relevant procedural details that help explain how the winner is determined."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "Citations correctly reference the filenames and page numbers present in the retrieved context, and the cited passages support the claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is accurate, fully supported by the retrieved material, and well‑cited."
+        }
+    },
+    {
+        "id": "Q04",
+        "batch": "batch_1",
+        "category": "comparative",
+        "question": "Why does Nepal use both direct and proportional electoral systems?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer fully addresses the question by explaining the reasons Nepal uses both direct and proportional systems, covering local representation and preventing exclusion of communities, which aligns with the reference answer. It also expands on related aspects such as inclusivity and combining strengths, all of which are relevant to the question."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context from the YFD Handbook pages 24, 25, and 91, and the content matches the cited passages."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer focuses exclusively on the reasons for the mixed electoral system, with no irrelevant or extraneous information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The cited filenames and page numbers (YFD Handbook, pages 24, 25, 91) are present in the retrieved context and correctly support the associated claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The generated answer is comprehensive, accurate, and well-supported by the retrieved sources, meeting all evaluation criteria."
+        }
+    },
+    {
+        "id": "Q05",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "Which constitutional body is responsible for conducting elections in Nepal?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer correctly identifies the Election Commission of Nepal as the constitutional body responsible for conducting elections, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "The claim is directly supported by the retrieved context (chunk_00335) which states that the Election Commission is the main constitutionally responsible body for conducting elections."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation refers to \"English version- YFD Handbook.pdf, page 47\", which matches the retrieved source and page number."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is accurate, fully supported by the retrieved context, directly relevant, and correctly cited."
+        }
+    },
+    {
+        "id": "Q06",
+        "batch": "batch_1",
+        "category": "procedural",
+        "question": "What are the Election Commission's main election-management responsibilities?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately lists all the main election‑management responsibilities as specified in the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims are directly supported by the retrieved context, particularly chunk 00336 which enumerates the same responsibilities."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation refers to YFD Handbook.pdf page 48, which is present in the retrieved context and supports the listed responsibilities."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is correct, fully faithful, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q07",
+        "batch": "batch_1",
+        "category": "conceptual",
+        "question": "What regulatory and monitoring responsibilities does the Election Commission have?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer fully covers all regulatory and monitoring responsibilities of the Election Commission as outlined in the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims are directly supported by the retrieved context, particularly chunks 00335 and 00336 which list the same responsibilities."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without irrelevant expansion."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation to \"English version‑YFD Handbook.pdf, page 48\" matches the retrieved chunk 00336 from page 48."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The generated answer is accurate, fully faithful to the source material, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q08",
+        "batch": "batch_1",
+        "category": "constitutional",
+        "question": "What responsibilities does Article 246(1) assign to the Election Commission?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately lists all responsibilities of Article 246(1) as stated in the reference answer: conduct, supervise, direct and control elections for the President, Vice‑President, Federal Parliament, Provincial Assemblies and Local Level, and prepare electoral rolls."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims are directly supported by the retrieved context (chunk_00218, page 134) which contains the exact wording of Article 246(1)."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation correctly references the PDF file “Constitution of Nepal (2nd amd. English)_xf33zb3.pdf” and page 134, which is present in the retrieved context."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The generated answer is fully correct, faithful, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q09",
+        "batch": "batch_1",
+        "category": "constitutional",
+        "question": "What additional powers and responsibilities are provided in Article 246(2)-(5)?",
+        "evaluation": {
+            "correctness": {
+                "score": 1,
+                "reason": "The answer does not provide the requested information about Article 246(2)-(5) and incorrectly states that the excerpts lack the relevant text, whereas the reference answer contains the details."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "The claim that the provided excerpts do not contain Article 246(2)-(5) is supported by the retrieved context, which indeed does not include those clauses."
+            },
+            "answer_relevancy": {
+                "score": 1,
+                "reason": "The answer fails to address the question and instead offers an apology and a request for more information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "No citations were provided, so there are no citation inaccuracies."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is incorrect and unhelpful, though its factual claim about the absence of the relevant text is supported by the retrieved context."
+        }
+    },
+    {
+        "id": "Q10",
+        "batch": "batch_1",
+        "category": "procedural",
+        "question": "What is a voter list, why is it important, and how is it maintained?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately defines a voter list, explains its importance, and describes its maintenance, matching the reference answer and retrieved context."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context; no unsupported statements are present."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The response directly addresses the question and includes relevant details without unnecessary expansion."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "All cited filenames and page numbers appear in the retrieved context and correctly support the associated claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is comprehensive, accurate, and well-supported by the provided sources."
+        }
+    },
+    {
+        "id": "Q11",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "How many members make up the Election Commission of Nepal, and what is its leadership structure?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer correctly states that the Election Commission has five members and is headed by a Chief Election Commissioner, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context, which states five members, three in office, two vacant, and that it is headed by Chief Officiating Election Commissioner Ram Prasad Bhandari."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question, providing the number of members and the leadership structure without irrelevant details."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation refers to 2026_Nepal_General Elections FAQs.pdf, page 6, which is present in the retrieved context and supports the claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is accurate, fully supported by the retrieved context, and properly cited."
+        }
+    },
+    {
+        "id": "Q12",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "Who appoints the Chief Election Commissioner and other Election Commissioners in Nepal?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer correctly states that the President appoints the Chief Election Commissioner and other Election Commissioners on the recommendation of the Constitutional Council, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context, specifically the Constitution clause and the YFD Handbook."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without irrelevant details."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The cited filenames and page numbers (Constitution of Nepal (2nd amd. English)_xf33zb3.pdf, Page 133; English version- YFD Handbook.pdf, Page 47) are present in the retrieved context and support the claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is concise, accurate, fully supported by the retrieved sources, and properly cited."
+        }
+    },
+    {
+        "id": "Q13",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "What is the term of office of the Chief Election Commissioner and other Election Commissioners?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately states that the term of office is six years from the date of appointment, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "The claim is directly supported by the retrieved context, which states the term is six years."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation correctly references the document and page number that contain the supporting clause."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is correct, faithful, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q14",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "Under what circumstances can the office of the Chief Election Commissioner or an Election Commissioner become vacant?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately lists all five circumstances for vacancy as specified in the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All claims are directly supported by the retrieved context (page 133, clause 4(a)-(e))."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without irrelevant details."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "Citations correctly reference the retrieved document and page numbers that contain the relevant clauses."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is fully correct, faithful, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q15",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "What assistance must the different levels of government provide to the Election Commission?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately states that the Government of Nepal, Provincial Government, and Local Government must provide employees and other assistance to the Election Commission, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "The claim is directly supported by the retrieved context (chunk_00219, page 135) which contains the same statement."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation correctly references the Constitution of Nepal (2nd amd. English)_xf33zb3.pdf, page 135, which appears in the retrieved context."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is correct, faithful, relevant, and properly cited."
+        }
+    },
+    {
+        "id": "Q16",
+        "batch": "batch_2",
+        "category": "conceptual",
+        "question": "What is proportional representation in Nepal's electoral system?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately explains proportional representation in Nepal, covering voting method, seat allocation, closed lists, and the mixed system with FPTP. It fully addresses the question and aligns with the reference answer."
+            },
+            "faithfulness": {
+                "score": 4,
+                "reason": "Most factual claims are supported by the retrieved context. The only unsupported claims are the specific 50% women quota and the reference to Article 86 sub‑clauses (2) and (3)."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "All information directly pertains to the question; no irrelevant content is included."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "All cited sources and page numbers match the retrieved context and support the associated claims."
+            },
+            "unsupported_claims": [
+                "Women (at least 50% of the list)",
+                "These requirements are codified in the Constitution (Article 86, sub‑clauses (2) and (3))"
+            ],
+            "citation_issues": [],
+            "overall_observation": "The answer is comprehensive, correct, and largely faithful to the provided sources, but it contains two unsupported claims regarding the exact women quota and a specific constitutional article."
+        }
+    },
+    {
+        "id": "Q17",
+        "batch": "batch_2",
+        "category": "comparative",
+        "question": "How do First Past the Post and Proportional Representation differ in terms of voting and representation?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately explains the differences between FPTP and PR in terms of voting and representation, covering all key points from the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context, with appropriate citations."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question and provides relevant details without irrelevant content."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "All cited sources and page numbers are present in the retrieved context and correctly support the associated claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "Excellent, comprehensive, and fully supported answer."
+        }
+    },
+    {
+        "id": "Q18",
+        "batch": "batch_2",
+        "category": "conceptual",
+        "question": "How does proportional representation help ensure inclusive representation in Nepal?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately explains how proportional representation ensures inclusive representation in Nepal, listing the same groups as the reference answer and describing the mechanisms (vote share allocation, closed lists, mandatory inclusion)."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual claims are directly supported by the retrieved context from the YFD Handbook pages 25 and 91."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer focuses solely on the question, providing relevant details without unnecessary expansion."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "Citations refer to documents and page numbers that appear in the retrieved context and correctly support the associated claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The generated answer is comprehensive, accurate, fully supported by the provided sources, and well-cited."
+        }
+    },
+    {
+        "id": "Q19",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "How are seats allocated to political parties under Nepal's proportional representation system?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer accurately explains that seats are allocated to parties based on the proportion of votes received and that representatives are chosen from a closed list, matching the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "All factual statements are directly supported by the retrieved context."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question and provides additional relevant context without irrelevant content."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "All cited sources and page numbers are present in the retrieved context and correctly support the claims."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is comprehensive, accurate, and fully supported by the provided references."
+        }
+    },
+    {
+        "id": "Q20",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "Can a Chief Election Commissioner or Election Commissioner be reappointed after completing their term?",
+        "evaluation": {
+            "correctness": {
+                "score": 5,
+                "reason": "The answer correctly states that neither the Chief Election Commissioner nor an Election Commissioner can be reappointed after completing their term, which aligns with the reference answer."
+            },
+            "faithfulness": {
+                "score": 5,
+                "reason": "The claim that they are not eligible for reappointment is directly supported by the retrieved context from page 133."
+            },
+            "answer_relevancy": {
+                "score": 5,
+                "reason": "The answer directly addresses the question without adding irrelevant information."
+            },
+            "citation_accuracy": {
+                "score": 5,
+                "reason": "The citation refers to the correct document and page number that contain the supporting clause."
+            },
+            "unsupported_claims": [],
+            "citation_issues": [],
+            "overall_observation": "The answer is concise, accurate, fully supported by the retrieved context, and properly cited."
+        }
+    }
+]

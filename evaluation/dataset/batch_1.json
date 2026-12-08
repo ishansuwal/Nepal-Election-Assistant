@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "Q01",
+    "category": "factual",
+    "question": "What is an election, and what role does it play in democratic governance?",
+    "reference_answer": "An election is a formal process through which citizens choose representatives by voting for candidates or political parties. It allows citizens to select leadership, grant governing authority, and hold government accountable.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [15]
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "category": "conceptual",
+    "question": "What is an electoral system?",
+    "reference_answer": "An electoral system is the set of rules and procedures that determines how votes are converted into seats and how representatives are selected.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [24]
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "category": "factual",
+    "question": "How does the First Past the Post (FPTP) system determine the winner?",
+    "reference_answer": "Voters cast their votes for individual candidates in an electoral constituency. The candidate receiving the highest number of votes wins.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [24]
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "category": "comparative",
+    "question": "Why does Nepal use both direct and proportional electoral systems?",
+    "reference_answer": "Nepal uses both systems to protect local representation while ensuring that communities are not excluded from the state. The handbook identifies the House of Representatives as an example of this mixed system.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [24]
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "category": "factual",
+    "question": "Which constitutional body is responsible for conducting elections in Nepal?",
+    "reference_answer": "The Election Commission is Nepal's main constitutionally responsible body for conducting elections. Its jurisdiction includes national and local elections, and its election-related directives are binding.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [47]
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "category": "procedural",
+    "question": "What are the Election Commission's main election-management responsibilities?",
+    "reference_answer": "Its responsibilities include organizing and conducting elections at federal, provincial and local levels; preparing and updating voter lists; arranging polling centres; managing candidate nominations; providing election symbols; counting votes; and announcing results.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [48]
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "category": "conceptual",
+    "question": "What regulatory and monitoring responsibilities does the Election Commission have?",
+    "reference_answer": "The Election Commission registers and regulates political parties, formulates and implements the election code of conduct, sets election-expense limits, ensures compliance with election laws, issues directives, monitors election activities and takes action against code violations. It can also seek security arrangements, investigate complaints and, where necessary, cancel elections, as described in the handbook.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [48]
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "category": "constitutional",
+    "question": "What responsibilities does Article 246(1) assign to the Election Commission?",
+    "reference_answer": "The Election Commission must conduct, supervise, direct and control elections for the President, Vice-President, Federal Parliament, Provincial Assemblies and Local Level. For these purposes, it must prepare electoral rolls.",
+    "expected_sources": [
+      {
+        "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+        "pages": [134]
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "category": "constitutional",
+    "question": "What additional powers and responsibilities are provided in Article 246(2)-(5)?",
+    "reference_answer": "Clause (2): The Commission holds referendums on matters of national importance in accordance with the Constitution and federal law. Clause (3): It decides questions about a candidate's qualifications when they arise after nomination but before election results are declared. Clause (4): It may delegate its functions, duties and powers to the Chief Election Commissioner, an Election Commissioner or a government employee, subject to specified conditions. Clause (5): Other functions, duties, powers and procedural rules are provided for in federal law.",
+    "expected_sources": [
+      {
+        "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+        "pages": [134, 135]
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "category": "procedural",
+    "question": "What is a voter list, why is it important, and how is it maintained?",
+    "reference_answer": "A voter list is the official list of citizens eligible to vote. A person's name must appear on it to vote. It helps enforce one-person-one-vote, prevent fake or duplicate voting and support fair elections. The Election Commission updates the list. Registration is available after turning 18, while new registration stops after the election date is announced; errors in name, age or address can still be corrected.",
+    "expected_sources": [
+      {
+        "document": "English version- YFD Handbook.pdf",
+        "pages": [65]
+      }
+    ]
+  }
+]

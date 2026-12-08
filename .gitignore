@@ -1,0 +1,30 @@
+
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+
+# Reference PDF documents
+data/raw/*.pdf
+
+# Ignore generated processing artifacts
+data/processed/*
+
+# Keep the final RAG application artifacts
+!data/processed/structure_aware_chunks.json
+!data/processed/structure_aware_index.faiss

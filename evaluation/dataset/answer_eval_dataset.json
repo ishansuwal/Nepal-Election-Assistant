@@ -1,0 +1,344 @@
+[
+    {
+        "id": "Q01",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "What is an election, and what role does it play in democratic governance?",
+        "reference_answer": "An election is a formal process through which citizens choose representatives by voting for candidates or political parties. It allows citizens to select leadership, grant governing authority, and hold government accountable.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    15
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q02",
+        "batch": "batch_1",
+        "category": "conceptual",
+        "question": "What is an electoral system?",
+        "reference_answer": "An electoral system is the set of rules and procedures that determines how votes are converted into seats and how representatives are selected.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    24
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q03",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "How does the First Past the Post (FPTP) system determine the winner?",
+        "reference_answer": "Voters cast their votes for individual candidates in an electoral constituency. The candidate receiving the highest number of votes wins.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    24
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q04",
+        "batch": "batch_1",
+        "category": "comparative",
+        "question": "Why does Nepal use both direct and proportional electoral systems?",
+        "reference_answer": "Nepal uses both systems to protect local representation while ensuring that communities are not excluded from the state. The handbook identifies the House of Representatives as an example of this mixed system.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    24
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q05",
+        "batch": "batch_1",
+        "category": "factual",
+        "question": "Which constitutional body is responsible for conducting elections in Nepal?",
+        "reference_answer": "The Election Commission is Nepal's main constitutionally responsible body for conducting elections. Its jurisdiction includes national and local elections, and its election-related directives are binding.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    47
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q06",
+        "batch": "batch_1",
+        "category": "procedural",
+        "question": "What are the Election Commission's main election-management responsibilities?",
+        "reference_answer": "Its responsibilities include organizing and conducting elections at federal, provincial and local levels; preparing and updating voter lists; arranging polling centres; managing candidate nominations; providing election symbols; counting votes; and announcing results.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    48
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q07",
+        "batch": "batch_1",
+        "category": "conceptual",
+        "question": "What regulatory and monitoring responsibilities does the Election Commission have?",
+        "reference_answer": "The Election Commission registers and regulates political parties, formulates and implements the election code of conduct, sets election-expense limits, ensures compliance with election laws, issues directives, monitors election activities and takes action against code violations. It can also seek security arrangements, investigate complaints and, where necessary, cancel elections, as described in the handbook.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    48
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q08",
+        "batch": "batch_1",
+        "category": "constitutional",
+        "question": "What responsibilities does Article 246(1) assign to the Election Commission?",
+        "reference_answer": "The Election Commission must conduct, supervise, direct and control elections for the President, Vice-President, Federal Parliament, Provincial Assemblies and Local Level. For these purposes, it must prepare electoral rolls.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    134
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q09",
+        "batch": "batch_1",
+        "category": "constitutional",
+        "question": "What additional powers and responsibilities are provided in Article 246(2)-(5)?",
+        "reference_answer": "Clause (2): The Commission holds referendums on matters of national importance in accordance with the Constitution and federal law. Clause (3): It decides questions about a candidate's qualifications when they arise after nomination but before election results are declared. Clause (4): It may delegate its functions, duties and powers to the Chief Election Commissioner, an Election Commissioner or a government employee, subject to specified conditions. Clause (5): Other functions, duties, powers and procedural rules are provided for in federal law.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    134,
+                    135
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q10",
+        "batch": "batch_1",
+        "category": "procedural",
+        "question": "What is a voter list, why is it important, and how is it maintained?",
+        "reference_answer": "A voter list is the official list of citizens eligible to vote. A person's name must appear on it to vote. It helps enforce one-person-one-vote, prevent fake or duplicate voting and support fair elections. The Election Commission updates the list. Registration is available after turning 18, while new registration stops after the election date is announced; errors in name, age or address can still be corrected.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    65
+                ]
+            }
+        ],
+        "relevant_chunks": []
+    },
+    {
+        "id": "Q11",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "How many members make up the Election Commission of Nepal, and what is its leadership structure?",
+        "reference_answer": "The Election Commission consists of a Chief Election Commissioner and four other Commissioners. The Chief Election Commissioner serves as its chairperson.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    133
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00217"
+        ]
+    },
+    {
+        "id": "Q12",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "Who appoints the Chief Election Commissioner and other Election Commissioners in Nepal?",
+        "reference_answer": "The President appoints the Chief Election Commissioner and other Election Commissioners on the recommendation of the Constitutional Council.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    133
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00217"
+        ]
+    },
+    {
+        "id": "Q13",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "What is the term of office of the Chief Election Commissioner and other Election Commissioners?",
+        "reference_answer": "Their term of office is six years from the date of appointment.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    133
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00217"
+        ]
+    },
+    {
+        "id": "Q14",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "Under what circumstances can the office of the Chief Election Commissioner or an Election Commissioner become vacant?",
+        "reference_answer": "The office becomes vacant if the Commissioner resigns in writing to the President, reaches 65 years of age, is impeached under Article 101, is removed by the President on the recommendation of the Constitutional Council due to physical or mental illness preventing the discharge of duties, or dies.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    133
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00217"
+        ]
+    },
+    {
+        "id": "Q15",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "What assistance must the different levels of government provide to the Election Commission?",
+        "reference_answer": "The Government of Nepal, Provincial Government, and Local Government must provide the employees and other assistance required by the Election Commission to perform its constitutional functions.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    135
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00219"
+        ]
+    },
+    {
+        "id": "Q16",
+        "batch": "batch_2",
+        "category": "conceptual",
+        "question": "What is proportional representation in Nepal's electoral system?",
+        "reference_answer": "In proportional representation, voters cast their votes for political parties. Seats are allocated to parties according to their proportion of the total votes received, and representatives are selected from the party's previously submitted closed list.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    25
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00313"
+        ]
+    },
+    {
+        "id": "Q17",
+        "batch": "batch_2",
+        "category": "comparative",
+        "question": "How do First Past the Post and Proportional Representation differ in terms of voting and representation?",
+        "reference_answer": "Under FPTP, voters vote for individual candidates in constituencies, emphasizing local representation. Under PR, voters vote for political parties, and seats are allocated according to their share of total votes, supporting inclusive representation.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    25
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00312",
+            "chunk_00313"
+        ]
+    },
+    {
+        "id": "Q18",
+        "batch": "batch_2",
+        "category": "conceptual",
+        "question": "How does proportional representation help ensure inclusive representation in Nepal?",
+        "reference_answer": "The PR system aims to ensure representation of women, Dalits, Indigenous peoples and nationalities, Khas Arya, Madhesi, Tharu, Muslims, residents of backward regions, minorities, persons with disabilities, and other marginalized groups.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    25
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00313"
+        ]
+    },
+    {
+        "id": "Q19",
+        "batch": "batch_2",
+        "category": "procedural",
+        "question": "How are seats allocated to political parties under Nepal's proportional representation system?",
+        "reference_answer": "Seats are allocated to political parties based on the proportion of total votes they receive. Representatives are then selected from the party's previously submitted closed list according to the number of seats won.",
+        "expected_sources": [
+            {
+                "document": "English version- YFD Handbook.pdf",
+                "pages": [
+                    25
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00313"
+        ]
+    },
+    {
+        "id": "Q20",
+        "batch": "batch_2",
+        "category": "factual",
+        "question": "Can a Chief Election Commissioner or Election Commissioner be reappointed after completing their term?",
+        "reference_answer": "The Chief Election Commissioner and Commissioners appointed under Article 245(2) are not eligible for reappointment. However, a Commissioner may be appointed as the Chief Election Commissioner, and the term is calculated to include their previous service as a Commissioner.",
+        "expected_sources": [
+            {
+                "document": "Constitution of Nepal (2nd amd. English)_xf33zb3.pdf",
+                "pages": [
+                    133
+                ]
+            }
+        ],
+        "relevant_chunks": [
+            "chunk_00217"
+        ]
+    }
+]
