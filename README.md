@@ -29,7 +29,6 @@ The application retrieves relevant information from a collection of Nepal-specif
 
 **Question 2**
 
-![Question 2](screenshots/Q2.png)
 
 **Generated Answer**
 
